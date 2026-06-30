@@ -1,0 +1,37 @@
+canonical_identifier: bkk:krp/KR4k0414/v1
+canonical_location: https://kanripo.org/bkk/KR4k0414/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 列女傳一卷
+  identifiers:
+    krp: KR4k0414
+  tags:
+    kr-categories: KR4k
+    tls-dates: dat04500
+  source:
+    repository: tls-texts
+    path: data/tls/KR4k0414.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 1, filename: KR4k0414_001.yaml, hash: 'sha256:6af0717780e825014c460aa60527137cb466769bfe490bcbf1ba378322fa4458'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR4k0414_001.markers.yaml, hash: 'sha256:2971daee2da3d5b5b706f96560bd6678f0b5c1cd06820467d348f98cf90fa623'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR4k0414_CHANT_001-1a.1-h
+    span:
+    - body
+    - 0
+    - 789
+  label: 列女傳
+  type: section
+  level: 1
+hash: sha256:7ace3ff1b0099c55057748cc5a695d8da3b5af5bb6a357b6b49d2db291b78faa
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
